@@ -5,69 +5,37 @@
 <meta charset="utf-8">
 <title>zuzanna antosik – home</title>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&amp;display=swap" rel="stylesheet">
-<style>
-body{margin:0}
-header{position:sticky;top:0;z-index:20;background:rgba(251,249,246,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.mnav{display:none}.mnav summary{width:44px;height:44px;background:url(images/menu.svg) center/30px auto no-repeat}.mnav[open] summary{background-image:url(images/close.svg)}
-.mnav nav{position:absolute;left:0;right:0;top:100%;background:#fbf9f6;display:flex;flex-direction:column;align-items:center;gap:22px;padding:48px 20px;min-height:calc(100vh - 80px);box-sizing:border-box;font-size:28px;letter-spacing:-0.02em}
-@media(max-width:760px){.dnav{display:none!important}.mnav{display:block}.logo img{height:46px!important}.logo{font-size:19px!important}}
-@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}}
-@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-a{color:#111;text-decoration:none}
-.ul,a.lnk,a:hover,nav a.on,details[open] summary .nm{background-image:url(images/underline.svg);background-repeat:no-repeat;background-size:100% 8px;background-position:0 100%;padding-bottom:7px}
-nav a{padding-bottom:7px}
-.grid{columns:2;column-gap:10px}.grid a{break-inside:avoid;margin-bottom:10px}
-@media(min-width:900px){.grid{columns:3;column-gap:20px}.grid a{margin-bottom:20px}}
-.tile{position:relative;overflow:hidden;display:block;border-radius:2px}
-.tile img{width:100%;display:block;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-.tile::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.35));transition:background .4s}
-.tile span{position:absolute;left:14px;bottom:12px;z-index:1;color:#fff;font-size:14px;padding-bottom:7px;background-image:url(images/underline-white.svg);background-repeat:no-repeat;background-size:100% 8px;background-position:0 100%;transition:opacity .35s,transform .35s}
-@media(hover:hover){.tile::after{background:rgba(0,0,0,0)}.tile:hover::after{background:rgba(0,0,0,.22)}.tile span{opacity:0;left:50%;bottom:auto;top:50%;font-size:20px;letter-spacing:-0.01em;white-space:nowrap;transform:translate(-50%,-35%)}.tile:hover span{opacity:1;transform:translate(-50%,-50%)}.tile:hover img{transform:scale(1.05)}}
-summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
-summary .pl{display:inline-block;transition:transform .3s}details[open] summary .pl{transform:rotate(45deg)}
-.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:start;padding-top:56px;padding-bottom:40px}
-.pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pics img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:2px}.pics img+img{margin-top:48px}
-.ab h1{margin-bottom:28px!important}.ab .lead{font-size:20px;line-height:1.5;margin:0 0 22px;letter-spacing:-0.01em}.ab p{font-size:16px;line-height:1.65;margin:0 0 16px}.ab .more{margin:24px 0 0}
-.ct h1{margin-bottom:20px!important}.ct .lead{font-size:18px;line-height:1.6;margin:0 0 40px;max-width:520px}.ct ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:22px;font-size:clamp(20px,2.4vw,28px);letter-spacing:-0.02em}.ct small{display:block;font-size:13px;color:#6b6b6b;margin-bottom:4px;letter-spacing:0}
-.ctimg{width:100%;max-width:400px;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:2px;justify-self:end}
-@media(max-width:760px){.split{grid-template-columns:1fr;gap:24px;padding-bottom:24px}.pics img{aspect-ratio:4/3}.pics img+img{margin-top:0}.ab h1,.ct h1{font-size:38px!important;margin-bottom:16px!important}.ab .lead{font-size:17px;margin-bottom:14px}.ab p{font-size:15px;line-height:1.55;margin-bottom:10px}.ab .more{margin-top:14px}.ct .lead{font-size:16px;margin-bottom:28px}.ct ul{gap:18px}.ctimg{max-width:none;aspect-ratio:3/2;justify-self:stretch}}
-@media(max-width:760px){main section[style*="padding-top"],main .split{padding-top:28px!important}
-main p,main ol,main ul:not(.cl){font-size:15px!important;line-height:1.6!important}main .lead{font-size:17px!important;line-height:1.5!important}
-main h2,main summary{font-size:24px!important}main summary .pl{font-size:22px!important}main h3{font-size:14px!important}
-main nav[aria-label=recipes]{font-size:20px!important}.ct ul{font-size:20px!important}footer{font-size:13px!important;padding-top:64px!important}}
-@media(max-width:760px){.grid{columns:1}.grid a{margin-bottom:16px}.tile img{aspect-ratio:4/5!important}.tile span,.tile::after{display:none}
-.wph{grid-template-columns:1fr!important;gap:14px!important}.ab .pics{order:2;grid-template-columns:1fr;gap:16px;margin-top:12px}.ab .pics img{aspect-ratio:4/5}}
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div style="font-family: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif; font-weight: 400; color: #111; background: #fbf9f6; min-height: 100vh; display: flex; flex-direction: column">
-<header style="width: 100%"><div style="max-width: 1280px; margin: 0 auto; padding-left: 20px; padding-right: 20px; box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; gap: 12px 24px; padding-top: 18px; padding-bottom: 18px">
-<a class="logo" href="index.html" aria-label="zuzanna antosik, home" style="display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em; text-decoration: none"><img src="images/logo.png" alt="" style="height: 64px; width: auto; display: block">zuzanna antosik</a>
-<nav class="dnav" style="display: flex; flex-wrap: wrap; gap: 26px; font-size: 19px"><a href="work.html">work</a><a href="recipes.html">recipes</a><a href="about.html">about me</a><a href="contact.html">contact</a></nav>
+<div class="page">
+<header class="site-header"><div class="wrap header-bar">
+<a class="logo" href="index.html" aria-label="zuzanna antosik, home"><img src="images/logo.png" alt="" class="logo-img">zuzanna antosik</a>
+<nav class="dnav"><a href="work.html">work</a><a href="recipes.html">recipes</a><a href="about.html">about me</a><a href="contact.html">contact</a></nav>
 <details class="mnav"><summary aria-label="menu"></summary><nav><a href="work.html">work</a><a href="recipes.html">recipes</a><a href="about.html">about me</a><a href="contact.html">contact</a></nav></details>
 </div></header>
-<main style="flex: 1 0 auto">
-<section style="max-width: 1280px; margin: 0 auto; padding-left: 20px; padding-right: 20px; box-sizing: border-box; padding-top: 56px; padding-bottom: 72px; text-align: center">
-<h1 style="font-weight: 500; letter-spacing: -0.035em; line-height: 1; margin: 0; font-size: clamp(40px, 8vw, 72px)">zuzanna antosik</h1>
-<p style="font-size: 18px; line-height: 1.5; margin: 14px auto 0; max-width: 520px">small bites, cool plates and food for good company.</p>
+<main class="content">
+<section class="wrap top home-intro">
+<h1 class="title">zuzanna antosik</h1>
+<p class="tagline">small bites, cool plates and food for good company.</p>
 </section>
-<section style="max-width: 1280px; margin: 0 auto; padding-left: 20px; padding-right: 20px; box-sizing: border-box">
+<section class="wrap">
 <div class="grid">
-<a class="tile rv" href="work.html#cphfw"><img src="images/cphfw-1.jpg" alt="Copenhagen Fashion Week" style="aspect-ratio: 4 / 5"><span>Copenhagen Fashion Week</span></a>
-<a class="tile rv" href="work.html#movie-night"><img src="images/movie-night-1.jpg" alt="Movie nights" style="aspect-ratio: 3 / 4"><span>Movie nights</span></a>
-<a class="tile rv" href="work.html#book-club"><img src="images/book-club-3.jpg" alt="Pages in Places · book club" style="aspect-ratio: 1 / 1"><span>Pages in Places · book club</span></a>
-<a class="tile rv" href="work.html#book-swap"><img src="images/book-swap-1.jpg" alt="Pages in Places · book swap" style="aspect-ratio: 1 / 1"><span>Pages in Places · book swap</span></a>
-<a class="tile rv" href="work.html#cphfw"><img src="images/cphfw-2.jpg" alt="Copenhagen Fashion Week" style="aspect-ratio: 4 / 5"><span>Copenhagen Fashion Week</span></a>
-<a class="tile rv" href="work.html#movie-night"><img src="images/movie-night-2.jpg" alt="Movie nights" style="aspect-ratio: 3 / 4"><span>Movie nights</span></a>
-<a class="tile rv" href="work.html#book-club"><img src="images/book-club-2.jpg" alt="Pages in Places · book club" style="aspect-ratio: 1 / 1"><span>Pages in Places · book club</span></a>
-<a class="tile rv" href="work.html#cphfw"><img src="images/cphfw-3.jpg" alt="Copenhagen Fashion Week" style="aspect-ratio: 4 / 5"><span>Copenhagen Fashion Week</span></a>
-<a class="tile rv" href="work.html#book-swap"><img src="images/book-swap-2.jpg" alt="Pages in Places · book swap" style="aspect-ratio: 3 / 4"><span>Pages in Places · book swap</span></a>
+<a class="tile rv" href="work.html#cphfw"><img src="images/cphfw-1.jpg" alt="Copenhagen Fashion Week" class="ar-4-5"><span>Copenhagen Fashion Week</span></a>
+<a class="tile rv" href="work.html#movie-night"><img src="images/movie-night-1.jpg" alt="Movie nights" class="ar-3-4"><span>Movie nights</span></a>
+<a class="tile rv" href="work.html#book-club"><img src="images/book-club-3.jpg" alt="Pages in Places · book club" class="ar-1-1"><span>Pages in Places · book club</span></a>
+<a class="tile rv" href="work.html#book-swap"><img src="images/book-swap-1.jpg" alt="Pages in Places · book swap" class="ar-1-1"><span>Pages in Places · book swap</span></a>
+<a class="tile rv" href="work.html#cphfw"><img src="images/cphfw-2.jpg" alt="Copenhagen Fashion Week" class="ar-4-5"><span>Copenhagen Fashion Week</span></a>
+<a class="tile rv" href="work.html#movie-night"><img src="images/movie-night-2.jpg" alt="Movie nights" class="ar-3-4"><span>Movie nights</span></a>
+<a class="tile rv" href="work.html#book-club"><img src="images/book-club-2.jpg" alt="Pages in Places · book club" class="ar-1-1"><span>Pages in Places · book club</span></a>
+<a class="tile rv" href="work.html#cphfw"><img src="images/cphfw-3.jpg" alt="Copenhagen Fashion Week" class="ar-4-5"><span>Copenhagen Fashion Week</span></a>
+<a class="tile rv" href="work.html#book-swap"><img src="images/book-swap-2.jpg" alt="Pages in Places · book swap" class="ar-3-4"><span>Pages in Places · book swap</span></a>
 </div>
 </section>
 </main>
-<footer style="max-width: 1280px; margin: 0 auto; padding-left: 20px; padding-right: 20px; box-sizing: border-box; width: 100%; padding-top: 112px; padding-bottom: 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; font-size: 15px">
-<span style="display: flex; flex-wrap: wrap; gap: 8px 24px"><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=zuzanna.antosik@gmail.com">zuzanna.antosik@gmail.com</a><a href="https://www.instagram.com/zuzizuum/">@zuzizuum</a><a href="tel:+4550367886">+45 50 36 78 86</a></span>
-<span style="color: #6b6b6b">cooking and collecting plates</span>
+<footer class="wrap site-footer">
+<span class="footer-links"><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=zuzanna.antosik@gmail.com">zuzanna.antosik@gmail.com</a><a href="https://www.instagram.com/zuzizuum/">@zuzizuum</a><a href="tel:+4550367886">+45 50 36 78 86</a></span>
+<span class="muted">cooking and collecting plates</span>
 </footer>
 </div>
 <script>function o(){if(location.hash){var d=document.querySelector(location.hash);if(d&&d.tagName=="DETAILS")d.open=true}}o();addEventListener("hashchange",o);document.querySelectorAll("details").forEach(function(d){d.addEventListener("toggle",function(){if(d.open)document.querySelectorAll("details").forEach(function(x){if(x!==d)x.open=false})})})</script>
