@@ -16,11 +16,12 @@
 </div></header>
 <main class="content">
 <section id="top" class="wrap top recipes-top">
-<div class="pin">
 <h1 class="title title-recipes">recipes</h1>
-<p class="intro intro-recipes">Things I make again and again.</p>
-<nav class="secnav" aria-label="recipes"><a href="#persimmon">persimmon rosette tart</a><a href="#carrot">gluten-free carrot cake</a></nav>
-</div>
+<p class="intro intro-recipes">Things I make again and again. Pick one:</p>
+<nav aria-label="recipes" class="recipe-menu">
+<a href="#persimmon">persimmon rosette tart ↓</a>
+<a href="#carrot">gluten-free carrot cake ↓</a>
+</nav>
 <article class="rv recipe" id="persimmon">
 <div class="recipe-photos-1"><img src="images/persimmon-tart.jpg" alt="Persimmon rosette tart" class="photo"></div>
 <h2 class="recipe-title">persimmon rosette tart</h2>
@@ -52,6 +53,6 @@
 <span class="muted">cooking and collecting plates</span>
 </footer>
 </div>
-<script>function o(){if(location.hash){var d=document.querySelector(location.hash);if(d&&d.tagName=="DETAILS")d.open=true}}o();addEventListener("hashchange",o);document.querySelectorAll("details").forEach(function(d){d.addEventListener("toggle",function(){if(d.open)document.querySelectorAll("details").forEach(function(x){if(x!==d)x.open=false})})});var L=document.querySelectorAll(".secnav a");function mk(id){L.forEach(function(a){var on=a.getAttribute("href")=="#"+id;a.classList.toggle("on",on);if(on){var n=a.parentNode;n.scrollLeft=a.offsetLeft-n.offsetLeft-(n.clientWidth-a.offsetWidth)/2}})}L.forEach(function(a){a.addEventListener("click",function(e){var t=document.querySelector(a.getAttribute("href"));if(!t)return;e.preventDefault();if(t.tagName=="DETAILS")t.open=true;t.scrollIntoView({behavior:"smooth"});history.replaceState(null,"",a.getAttribute("href"));mk(t.id)})});document.querySelectorAll("details[name=events]").forEach(function(d){d.addEventListener("toggle",function(){if(d.open)mk(d.id)})});var od=document.querySelector("details[name=events][open]");if(location.hash){var h=document.querySelector(location.hash);if(h){mk(h.id);addEventListener("load",function(){if(h.tagName=="DETAILS")h.open=true;h.scrollIntoView();mk(h.id)})}}else if(od)mk(od.id);var ar=document.querySelectorAll("article[id]");if(ar.length&&window.IntersectionObserver){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)mk(e.target.id)})},{rootMargin:"-40% 0px -55% 0px"});ar.forEach(function(x){io.observe(x)})}</script>
+<script>function o(){if(location.hash){var d=document.querySelector(location.hash);if(d&&d.tagName=="DETAILS")d.open=true}}o();addEventListener("hashchange",o);document.querySelectorAll("details").forEach(function(d){d.addEventListener("toggle",function(){if(d.open)document.querySelectorAll("details").forEach(function(x){if(x!==d)x.open=false})})})</script>
 </body>
 </html>
