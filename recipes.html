@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<title>zuzanna antosik – recipes</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+header{position:sticky;top:0;z-index:20;background:rgba(251,249,246,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.mnav{display:none}.mnav summary{width:44px;height:44px;background:url(images/menu.svg) center/30px auto no-repeat}.mnav[open] summary{background-image:url(images/close.svg)}
+.mnav nav{position:absolute;left:0;right:0;top:100%;background:#fbf9f6;display:flex;flex-direction:column;align-items:center;gap:22px;padding:48px 20px;min-height:calc(100vh - 80px);box-sizing:border-box;font-size:28px;letter-spacing:-0.02em}
+@media(max-width:760px){.dnav{display:none!important}.mnav{display:block}.logo img{height:46px!important}.logo{font-size:19px!important}}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+a{color:#111;text-decoration:none}
+.ul,a.lnk,a:hover,nav a.on,details[open] summary .nm{background-image:url(images/underline.svg);background-repeat:no-repeat;background-size:100% 8px;background-position:0 100%;padding-bottom:7px}
+nav a{padding-bottom:7px}
+.grid{columns:2;column-gap:10px}.grid a{break-inside:avoid;margin-bottom:10px}
+@media(min-width:900px){.grid{columns:3;column-gap:20px}.grid a{margin-bottom:20px}}
+.tile{position:relative;overflow:hidden;display:block;border-radius:2px}
+.tile img{width:100%;display:block;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.tile::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.35));transition:background .4s}
+.tile span{position:absolute;left:14px;bottom:12px;z-index:1;color:#fff;font-size:14px;padding-bottom:7px;background-image:url(images/underline-white.svg);background-repeat:no-repeat;background-size:100% 8px;background-position:0 100%;transition:opacity .35s,transform .35s}
+@media(hover:hover){.tile::after{background:rgba(0,0,0,0)}.tile:hover::after{background:rgba(0,0,0,.22)}.tile span{opacity:0;left:50%;bottom:auto;top:50%;font-size:20px;letter-spacing:-0.01em;white-space:nowrap;transform:translate(-50%,-35%)}.tile:hover span{opacity:1;transform:translate(-50%,-50%)}.tile:hover img{transform:scale(1.05)}}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
+summary .pl{display:inline-block;transition:transform .3s}details[open] summary .pl{transform:rotate(45deg)}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:start;padding-top:56px;padding-bottom:40px}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pics img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:2px}.pics img+img{margin-top:48px}
+.ab h1{margin-bottom:28px!important}.ab .lead{font-size:20px;line-height:1.5;margin:0 0 22px;letter-spacing:-0.01em}.ab p{font-size:16px;line-height:1.65;margin:0 0 16px}.ab .more{margin:24px 0 0}
+.ct h1{margin-bottom:20px!important}.ct .lead{font-size:18px;line-height:1.6;margin:0 0 40px;max-width:520px}.ct ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:22px;font-size:clamp(20px,2.4vw,28px);letter-spacing:-0.02em}.ct small{display:block;font-size:13px;color:#6b6b6b;margin-bottom:4px;letter-spacing:0}
+.ctimg{width:100%;max-width:400px;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:2px;justify-self:end}
+@media(max-width:760px){.split{grid-template-columns:1fr;gap:24px;padding-bottom:24px}.pics img{aspect-ratio:4/3}.pics img+img{margin-top:0}.ab h1,.ct h1{font-size:38px!important;margin-bottom:16px!important}.ab .lead{font-size:17px;margin-bottom:14px}.ab p{font-size:15px;line-height:1.55;margin-bottom:10px}.ab .more{margin-top:14px}.ct .lead{font-size:16px;margin-bottom:28px}.ct ul{gap:18px}.ctimg{max-width:none;aspect-ratio:3/2;justify-self:stretch}}
+@media(max-width:760px){main section[style*="padding-top"],main .split{padding-top:28px!important}
+main p,main ol,main ul:not(.cl){font-size:15px!important;line-height:1.6!important}main .lead{font-size:17px!important;line-height:1.5!important}
+main h2,main summary{font-size:24px!important}main summary .pl{font-size:22px!important}main h3{font-size:14px!important}
+main nav[aria-label=recipes]{font-size:20px!important}.ct ul{font-size:20px!important}footer{font-size:13px!important;padding-top:64px!important}}
+</style>
+</head>
+<body>
+<div style="font-family: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif; font-weight: 400; color: #111; background: #fbf9f6; min-height: 100vh; display: flex; flex-direction: column">
+<header style="width: 100%"><div style="max-width: 1280px; margin: 0 auto; padding-left: 20px; padding-right: 20px; box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; gap: 12px 24px; padding-top: 18px; padding-bottom: 18px">
+<a class="logo" href="index.html" aria-label="zuzanna antosik, home" style="display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 500; letter-spacing: -0.02em; text-decoration: none"><img src="images/logo.png" alt="" style="height: 64px; width: auto; display: block">zuzanna antosik</a>
+<nav class="dnav" style="display: flex; flex-wrap: wrap; gap: 26px; font-size: 19px"><a href="work.html">work</a><a href="recipes.html" class="on" aria-current="page">recipes</a><a href="about.html">about me</a><a href="contact.html">contact</a></nav>
+<details class="mnav"><summary aria-label="menu"></summary><nav><a href="work.html">work</a><a href="recipes.html" class="on" aria-current="page">recipes</a><a href="about.html">about me</a><a href="contact.html">contact</a></nav></details>
+</div></header>
+<main style="flex: 1 0 auto">
+<section id="top" style="max-width: 1280px; margin: 0 auto; padding-left: 20px; padding-right: 20px; box-sizing: border-box; padding-top: 56px">
+<h1 style="font-weight: 500; letter-spacing: -0.035em; line-height: 1; margin: 0; font-size: clamp(40px, 8vw, 72px); margin-bottom: 16px; text-align: center">recipes</h1>
+<p style="font-size: 18px; line-height: 1.5; margin: 0 auto 24px; max-width: 520px; text-align: center">Things I make again and again. Pick one:</p>
+<nav aria-label="recipes" style="display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: clamp(22px, 3vw, 28px); letter-spacing: -0.02em">
+<a href="#persimmon">persimmon rosette tart ↓</a>
+<a href="#carrot">gluten-free carrot cake ↓</a>
+</nav>
+<article class="rv" id="persimmon" style="padding: 96px 0 24px; max-width: 640px; margin: 0 auto; text-align: center">
+<div style="width: 220px; max-width: 100%; margin: 0 auto 40px; display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 12px"><img src="images/persimmon-tart.jpg" alt="Persimmon rosette tart" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 2px"></div>
+<h2 style="font-size: clamp(28px, 4vw, 40px); font-weight: 500; letter-spacing: -0.025em; margin: 0 0 18px; line-height: 1.15">persimmon rosette tart</h2>
+<p style="font-size: 18px; line-height: 1.6; margin: 0 auto 44px; max-width: 520px">A big orange flower on a soft almond filling. It looks fancy, but it’s mostly slicing, and a little patience.</p>
+<h3 style="font-size: 15px; font-weight: 600; margin: 0 0 12px">you'll need</h3>
+<ul style="list-style: none; margin: 0 0 44px; padding: 0; font-size: 16px; line-height: 1.6"><li style="padding: 4px 0"><b style="font-weight: 600">for the pastry</b>: 200 g flour, 100 g cold butter, 40 g icing sugar, 1 egg yolk, a pinch of salt, a splash of cold water</li><li style="padding: 4px 0"><b style="font-weight: 600">for the almond filling</b>: 100 g soft butter, 100 g sugar, 2 eggs, 120 g ground almonds, 1 tbsp flour, a little vanilla</li><li style="padding: 4px 0"><b style="font-weight: 600">for the top</b>: 3 or 4 ripe but firm persimmons, a spoon of apricot jam or honey</li></ul>
+<h3 style="font-size: 15px; font-weight: 600; margin: 0 0 12px">then</h3>
+<ol style="margin: 0 0 32px; padding: 0; list-style-position: inside; font-size: 16px; line-height: 1.65"><li style="margin-bottom: 14px">Rub the butter into the flour, sugar and salt until sandy. Add the yolk and a splash of water, squeeze together, and let it rest in the fridge.</li><li style="margin-bottom: 14px">Roll it out, line a 23 cm tin and bake it blind at 180 °C until just pale gold.</li><li style="margin-bottom: 14px">Beat the butter and sugar, add the eggs, then fold in the almonds, flour and vanilla. Spread it in the tart case.</li><li style="margin-bottom: 14px">Slice the persimmons paper thin (a mandoline helps). Lay them in overlapping circles from the outside in, and roll a few slices tight for the middle.</li><li style="margin-bottom: 14px">Bake at 180 °C until the filling is set and golden at the edges, about 35 to 40 minutes.</li><li style="margin-bottom: 14px">Brush with warm jam or honey so it shines. Let it cool, if you can.</li></ol>
+<p style="font-size: 16px; line-height: 1.6; margin: 0; color: #6b6b6b">Good the next day too, maybe even better.</p>
+<p style="margin: 28px 0 0; font-size: 15px"><a href="#top">back up ↑</a></p>
+</article>
+
+<article class="rv" id="carrot" style="padding: 96px 0 24px; max-width: 640px; margin: 0 auto; text-align: center">
+<div style="width: 452px; max-width: 100%; margin: 0 auto 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px"><img src="images/carrot-cake-1.jpg" alt="Gluten-free carrot cake with carrot roses" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 2px"><img src="images/carrot-cake-2.jpg" alt="A slice of carrot cake" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 2px"></div>
+<h2 style="font-size: clamp(28px, 4vw, 40px); font-weight: 500; letter-spacing: -0.025em; margin: 0 0 18px; line-height: 1.15">gluten-free carrot cake</h2>
+<p style="font-size: 18px; line-height: 1.6; margin: 0 auto 44px; max-width: 520px">Dark, spiced and very moist, with almonds and buckwheat, cream cheese on top and little carrot roses because why not.</p>
+<h3 style="font-size: 15px; font-weight: 600; margin: 0 0 12px">you'll need</h3>
+<ul style="list-style: none; margin: 0 0 44px; padding: 0; font-size: 16px; line-height: 1.6"><li style="padding: 4px 0"><b style="font-weight: 600">for the cake</b>: 200 g ground almonds, 100 g buckwheat flour, 2 tsp gluten-free baking powder, cinnamon, ginger, nutmeg, a pinch of salt, 3 eggs, 150 g brown sugar, 120 ml neutral oil, 250 g grated carrots, a handful of walnuts</li><li style="padding: 4px 0"><b style="font-weight: 600">for the frosting</b>: 200 g cream cheese, 60 g soft butter, 60 g icing sugar, a bit of orange zest</li><li style="padding: 4px 0"><b style="font-weight: 600">for the roses</b>: 2 carrots, a spoon of sugar and a spoon of water</li></ul>
+<h3 style="font-size: 15px; font-weight: 600; margin: 0 0 12px">then</h3>
+<ol style="margin: 0 0 32px; padding: 0; list-style-position: inside; font-size: 16px; line-height: 1.65"><li style="margin-bottom: 14px">Heat the oven to 175 °C and line a 20 cm tin.</li><li style="margin-bottom: 14px">Mix the almonds, buckwheat, baking powder, spices and salt.</li><li style="margin-bottom: 14px">Whisk the eggs, sugar and oil, stir in the dry mix, then the carrots and walnuts.</li><li style="margin-bottom: 14px">Bake until a skewer comes out clean, about 40 to 45 minutes. Let it cool all the way.</li><li style="margin-bottom: 14px">Beat the butter and icing sugar, then the cream cheese and zest, just until smooth. Spread it on top.</li><li style="margin-bottom: 14px">Peel the carrots into long ribbons, dip them in the warm sugar water to soften, then roll them into roses and set them on the cake.</li></ol>
+<p style="font-size: 16px; line-height: 1.6; margin: 0; color: #6b6b6b">If it needs to be strictly gluten free, check every label.</p>
+<p style="margin: 28px 0 0; font-size: 15px"><a href="#top">back up ↑</a></p>
+</article>
+
+</section>
+</main>
+<footer style="max-width: 1280px; margin: 0 auto; padding-left: 20px; padding-right: 20px; box-sizing: border-box; width: 100%; padding-top: 112px; padding-bottom: 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; font-size: 15px">
+<span style="display: flex; flex-wrap: wrap; gap: 8px 24px"><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=zuzicooks@gmail.com">zuzicooks@gmail.com</a><a href="https://www.instagram.com/zuzizuum/">@zuzizuum</a><a href="tel:+4550367886">+45 50 36 78 86</a></span>
+<span style="color: #6b6b6b">cooking and collecting plates</span>
+</footer>
+</div>
+<script>function o(){if(location.hash){var d=document.querySelector(location.hash);if(d&&d.tagName=="DETAILS")d.open=true}}o();addEventListener("hashchange",o);document.querySelectorAll("details").forEach(function(d){d.addEventListener("toggle",function(){if(d.open)document.querySelectorAll("details").forEach(function(x){if(x!==d)x.open=false})})})</script>
+</body>
+</html>
